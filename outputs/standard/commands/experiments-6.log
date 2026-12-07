@@ -1,0 +1,66 @@
+{
+  "profile": "standard",
+  "configuration_sha256": "a7f236ec5a9e7d5e77caaa1fac7e34786a19917fd65f2a8b2114adf7290dbaf1",
+  "started_utc": "2026-12-03T20:50:10.928147+00:00",
+  "config": {
+    "profile": "standard",
+    "seeds": [
+      42,
+      71,
+      199
+    ],
+    "paper_scale": 1.0,
+    "episodes_per_machine": 8,
+    "hydraulic_episodes": 15,
+    "hydraulic_minutes": 60,
+    "bootstrap_repeats": 300,
+    "history": true
+  },
+  "evaluation": {
+    "version": 2,
+    "thermal": {
+      "horizon_minutes": 20,
+      "sensitivity_horizons_minutes": [
+        10,
+        30
+      ],
+      "warmup_minutes": 12,
+      "rolling_minutes": 12,
+      "candidate_c": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "permutation_repeats": 20,
+      "calibration": "sigmoid",
+      "alert_persistence": 3,
+      "cooldown_minutes": 5,
+      "hysteresis_ratio": 0.75,
+      "costs": {
+        "miss": 5,
+        "false_alert": 1,
+        "late": 0.5
+      }
+    },
+    "hydraulic": {
+      "dt_seconds": 0.1,
+      "interval_minutes": 2,
+      "window_minutes": 8,
+      "minimum_window_cycles": 3,
+      "minimum_reference_cycles": 15,
+      "minimum_quality": 0.9,
+      "peak_prominence_bar": 6,
+      "peak_minimum_distance_seconds": 7,
+      "alert_persistence": 2
+    }
+  },
+  "metrics": 210,
+  "event_results": 306,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1",
+  "output_file_count": 310
+}

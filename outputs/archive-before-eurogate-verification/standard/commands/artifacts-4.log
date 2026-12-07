@@ -1,0 +1,4 @@
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: C:\Users\Mohamed\Desktop\Article Moez\delivery\presentation.pptx.inspect.ndjson
+convert C:\Users\Mohamed\Desktop\Article Moez\delivery\presentation.pptx as a Impress document -> C:\Users\Mohamed\Desktop\Article Moez\delivery\presentation.pdf using filter : impress_pdf_Export
+Overwriting: C:\Users\Mohamed\Desktop\Article Moez\delivery\presentation.pdf

@@ -1,0 +1,25 @@
+case,model,metric,published,binary,published_minus_binary,interpretation,macro,weighted,micro,published_minus_macro,nearest_averaging
+hydraulic,distribution score,accuracy,0.918,0.9178356713426854,0.00016432865731463853,standard accuracy,,,,,
+hydraulic,distribution score,precision,0.833,0.1111111111111111,0.7218888888888888,published value agrees with binary recall,,,,,
+hydraulic,distribution score,recall,0.111,0.8333333333333334,-0.7223333333333334,published value agrees with binary precision,,,,,
+hydraulic,distribution score,specificity,0.998,0.9188640973630832,0.07913590263691683,published value agrees with negative predictive value,,,,,
+inverter,ANN,accuracy,0.9873,0.9872881355932204,1.186440677958256e-05,matches accuracy at four decimal places,0.9872881355932204,0.9872881355932204,0.9872881355932204,,
+inverter,ANN,precision,0.975,0.9496567505720824,0.025343249427917547,macro matches to three decimals,0.9748283752860412,0.9879280921537448,0.9872881355932204,0.00017162471395881784,macro
+inverter,ANN,recall,0.99,1.0,-0.010000000000000009,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9916392196605017,0.9872881355932204,0.9872881355932204,-0.001639219660501734,macro
+inverter,ANN,f1,0.98,0.9741784037558685,0.005821596244131477,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9828735657001111,0.9873986673128505,0.9872881355932204,-0.0028735657001111026,macro
+inverter,DT,accuracy,0.9441,0.9441448382126348,-4.483821263479015e-05,matches accuracy at four decimal places,0.9441448382126348,0.9441448382126348,0.9441448382126348,,
+inverter,DT,precision,0.965,1.0,-0.03500000000000003,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.965777672881756,0.9479678254484942,0.9441448382126348,-0.0007776728817560086,macro
+inverter,DT,recall,0.885,0.7670682730923695,0.11793172690763054,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.8835341365461847,0.9441448382126348,0.9441448382126348,0.0014658634538152748,macro
+inverter,DT,f1,0.915,0.8681818181818182,0.04681818181818187,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9163734115347019,0.9414530889691186,0.9441448382126348,-0.0013734115347018294,macro
+inverter,RF,accuracy,0.9532,0.9531972265023112,2.7734976888460494e-06,matches accuracy at four decimal places,0.9531972265023112,0.9531972265023112,0.9531972265023112,,
+inverter,RF,precision,0.97,1.0,-0.030000000000000027,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.971002386634845,0.9559115639629171,0.9531972265023112,-0.0010023866348449761,macro
+inverter,RF,recall,0.9,0.8048192771084337,0.09518072289156632,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9024096385542169,0.9531972265023112,0.9531972265023112,-0.002409638554216831,macro
+inverter,RF,f1,0.93,0.8918558077436582,0.0381441922563418,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9309961108277096,0.9513653517624374,0.9531972265023112,-0.000996110827709562,macro
+inverter,XGBoost,accuracy,0.9532,0.9531972265023112,2.7734976888460494e-06,matches accuracy at four decimal places,0.9531972265023112,0.9531972265023112,0.9531972265023112,,
+inverter,XGBoost,precision,0.97,1.0,-0.030000000000000027,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.971002386634845,0.9559115639629171,0.9531972265023112,-0.0010023866348449761,macro
+inverter,XGBoost,recall,0.9,0.8048192771084337,0.09518072289156632,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9024096385542169,0.9531972265023112,0.9531972265023112,-0.002409638554216831,macro
+inverter,XGBoost,f1,0.93,0.8918558077436582,0.0381441922563418,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9309961108277096,0.9513653517624374,0.9531972265023112,-0.000996110827709562,macro
+inverter,GNB,accuracy,0.9478,0.9478043143297381,-4.314329738130951e-06,matches accuracy at four decimal places,0.9478043143297381,0.9478043143297381,0.9478043143297381,,
+inverter,GNB,precision,0.97,0.996938775510204,-0.02693877551020407,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9666555226079036,0.9508956325189174,0.9478043143297381,0.0033444773920964233,macro
+inverter,GNB,recall,0.89,0.7847389558232932,0.10526104417670679,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.8919894424416694,0.9478043143297381,0.9478043143297381,-0.001989442441669431,macro
+inverter,GNB,f1,0.925,0.8782022471910113,0.04679775280898879,macro is approximate; ordinary three-decimal rounding cannot explain the difference,0.9224936962146992,0.9455436760417417,0.9478043143297381,0.002506303785300812,macro

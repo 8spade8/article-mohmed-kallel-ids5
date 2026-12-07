@@ -1,0 +1,70 @@
+Rows 25,475, unique 2,733, incidents 6
+{
+  "reproduction_rf": {
+    "accuracy": {
+      "published": 0.9532,
+      "recomputed": 0.952966,
+      "delta": -0.0002340000000000675
+    },
+    "precision": {
+      "published": 0.97,
+      "recomputed": 1.0,
+      "delta": 0.030000000000000027
+    },
+    "recall": {
+      "published": 0.9,
+      "recomputed": 0.804,
+      "delta": -0.09599999999999997
+    },
+    "f1": {
+      "published": 0.93,
+      "recomputed": 0.891353,
+      "delta": -0.0386470000000001
+    }
+  },
+  "r1_verbatim": {
+    "ann": 1.0,
+    "decision_tree": 0.807,
+    "random_forest": 0.983,
+    "xgboost": 0.981,
+    "gaussian_nb": 0.99
+  },
+  "r1_loio": {
+    "ann": 1.0,
+    "decision_tree": 0.85,
+    "random_forest": 0.961,
+    "xgboost": 0.699,
+    "gaussian_nb": 0.843
+  },
+  "r2_dedup": {
+    "ambient_only": 0.345,
+    "causal_residual": 1.0,
+    "combined_no_residual": 1.0,
+    "error_flags_only": 0.99,
+    "inverter_temperature_only": 0.946,
+    "position_ambient": 0.975,
+    "position_only": 0.976,
+    "raw": 1.0,
+    "residual_plus_raw": 1.0
+  },
+  "r2_loio_dedup": {
+    "ambient_only": 0.301,
+    "causal_residual": 0.985,
+    "combined_no_residual": 1.0,
+    "error_flags_only": 0.793,
+    "inverter_temperature_only": 0.95,
+    "position_ambient": 1.0,
+    "position_only": 1.0,
+    "raw": 1.0,
+    "residual_plus_raw": 1.0
+  },
+  "shuffle": {
+    "observed_residual_ap": 1.0,
+    "repeats": 6,
+    "median": 0.2125565816376417,
+    "low": 0.2113354887164307,
+    "high": 0.23879001176154008,
+    "at_or_above_observed": 0
+  },
+  "early_warning": false
+}

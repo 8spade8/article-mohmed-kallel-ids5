@@ -1,0 +1,98 @@
+[
+  {
+    "identifier": "01_paper_confusion",
+    "title": "Hydraulic confusion matrix",
+    "dataset_and_experiment": "Aslam et al. Table 1",
+    "evidence": "PAPER_RECOMPUTED",
+    "source": "research/audit/computed_metrics.json",
+    "units": "interval counts",
+    "configuration_sha256": null,
+    "caption": "Hydraulic confusion matrix",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Report audit and results"
+  },
+  {
+    "identifier": "02_paired_average_precision",
+    "title": "Paired prospective AP",
+    "dataset_and_experiment": "T2 joint",
+    "evidence": "SYNTHETIC_CONTRIBUTION",
+    "source": "metrics.csv",
+    "units": "probability",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Paired prospective AP",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Report audit and results"
+  },
+  {
+    "identifier": "03_robustness",
+    "title": "Test-time sensor stress",
+    "dataset_and_experiment": "T2 joint",
+    "evidence": "SYNTHETIC_CONTRIBUTION",
+    "source": "metrics.csv",
+    "units": "AP",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Test-time sensor stress",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Report audit and results"
+  },
+  {
+    "identifier": "04_hydraulic_alarm_tradeoff",
+    "title": "Hydraulic precision and recall",
+    "dataset_and_experiment": "H1 episode",
+    "evidence": "SYNTHETIC_BASELINE",
+    "source": "metrics.csv",
+    "units": "rates",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Hydraulic precision and recall",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Report audit and results"
+  },
+  {
+    "identifier": "05_hydraulic_telemetry",
+    "title": "Hydraulic sensor sample",
+    "dataset_and_experiment": "H1 seed 42",
+    "evidence": "SYNTHETIC_BASELINE",
+    "source": "hydraulic_example_42.csv.gz",
+    "units": "minutes, bar",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Hydraulic sensor sample",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Technical figures"
+  },
+  {
+    "identifier": "06_hydraulic_distributions",
+    "title": "Hydraulic distributions and PR",
+    "dataset_and_experiment": "H1 seed 42",
+    "evidence": "SYNTHETIC_BASELINE",
+    "source": "hydraulic_references_42.csv and predictions",
+    "units": "seconds, probability",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Hydraulic distributions and PR",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Technical figures"
+  },
+  {
+    "identifier": "07_inverter_test_diagnostics",
+    "title": "Inverter PR, ROC and reliability",
+    "dataset_and_experiment": "T2 joint seed 42",
+    "evidence": "SYNTHETIC_CONTRIBUTION",
+    "source": "predictions",
+    "units": "rates",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Inverter PR, ROC and reliability",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Technical figures"
+  },
+  {
+    "identifier": "08_feature_coefficients",
+    "title": "Standardized coefficient diagnostics",
+    "dataset_and_experiment": "T2 joint seed 42",
+    "evidence": "SYNTHETIC_CONTRIBUTION",
+    "source": "importance.csv",
+    "units": "log-odds weight",
+    "configuration_sha256": "0db91a672f11f7731700aed5393417e7d705a8b0a001199bc2a2fda9f4d77fcf",
+    "caption": "Standardized coefficient diagnostics",
+    "creation_script": "scripts/visual_evidence.py",
+    "location": "Technical figures"
+  }
+]

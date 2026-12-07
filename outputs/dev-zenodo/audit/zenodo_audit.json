@@ -1,0 +1,371 @@
+{
+  "evidence_category": "REAL_ZENODO",
+  "doi": "10.5281/zenodo.17491864",
+  "title": "Straddle Carrier Telemetry data for predictive maintenance from Eurogate Limassol",
+  "publication_date": "2025-10-31",
+  "license": "cc-by-4.0",
+  "provenance": {
+    "doi": "10.5281/zenodo.17491864",
+    "record_id": 17491864,
+    "title": "Straddle Carrier Telemetry data for predictive maintenance from Eurogate Limassol",
+    "publication_date": "2025-10-31",
+    "version": "v1",
+    "license": "cc-by-4.0",
+    "creators": [
+      "Cassera, Alessandro",
+      "Orphanides, Kyriacos",
+      "Herodotou, Herodotos",
+      "Michaelides, Michalis",
+      "Garro, Eduardo",
+      "Martinez Romero, \u00c1lvaro"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.3390/s25133923",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "file": "inverter_overtemperature_dataset.csv",
+    "bytes": 1971058,
+    "md5": "cd12c322a97cabb10bc90aabb492b458",
+    "sha256": "a4308fa4b10718218524e84b1037206f38fe89d8862fbdc90be6d4d86dbf764e",
+    "zenodo_checksum": "md5:cd12c322a97cabb10bc90aabb492b458",
+    "file_count": 1,
+    "local_path": "C:/Users/Mohamed/Desktop/Article Moez/data/raw/zenodo_17491864/inverter_overtemperature_dataset.csv",
+    "metadata_path": "C:/Users/Mohamed/Desktop/Article Moez/data/raw/zenodo_17491864/record_17491864.json"
+  },
+  "coverage": {
+    "case_study_2_inverter": true,
+    "case_study_1_hydraulic_pressure": false,
+    "source_code": false,
+    "cross_validation_fold_assignments": false,
+    "preprocessing_scripts": false,
+    "continuous_100ms_hydraulic_stream": false,
+    "machine_or_carrier_identifier": false,
+    "timestamps": false,
+    "evidence": "One CSV with inverter, motor and engine temperatures, hoist speed/torque references, engine error slots and ambient temperature. No PS1-PS4 pressure, flow, state code, timestamp, asset identifier or code file is included in the record."
+  },
+  "rows": {
+    "normal": 17873,
+    "faulty": 7602,
+    "total": 25475
+  },
+  "unique_rows": {
+    "normal": 1733,
+    "faulty": 1000,
+    "total": 2733
+  },
+  "columns": {
+    "count": 21,
+    "paper_features": [
+      "EngineTemperature",
+      "D1InverterTemperature",
+      "D2InverterTemperature",
+      "D3InverterTemperature",
+      "D4InverterTemperature",
+      "H1InverterTemperature",
+      "H2InverterTemperature",
+      "H1MotorTemperature",
+      "H2MotorTemperature",
+      "D1MotorTemperature",
+      "D2MotorTemperature",
+      "D3MotorTemperature",
+      "D4MotorTemperature",
+      "Hoist1SpeedReference",
+      "Hoist1TorqueReference",
+      "Hoist2SpeedReference",
+      "Hoist2TorqueReference",
+      "EngineErrorSlot1",
+      "EngineErrorSlot3",
+      "EngineErrorSlot5",
+      "AmbientTemperature"
+    ],
+    "missing_paper_features": [],
+    "extra_columns": [
+      "Failure/No Failure",
+      "Incident"
+    ],
+    "h3_inverter_temperature_present": false,
+    "paper_feature_count": 21,
+    "archive_feature_count": 21
+  },
+  "paper_counts": {
+    "training": {
+      "normal": {
+        "actual": 13914,
+        "paper": 13860,
+        "delta": 54
+      },
+      "faulty": {
+        "actual": 6352,
+        "paper": 6350,
+        "delta": 2
+      },
+      "total": {
+        "actual": 20266,
+        "paper": 20210,
+        "delta": 56
+      }
+    },
+    "test": {
+      "normal": {
+        "actual": 3959,
+        "paper": 3947,
+        "delta": 12
+      },
+      "faulty": {
+        "actual": 1250,
+        "paper": 1245,
+        "delta": 5
+      },
+      "total": {
+        "actual": 5209,
+        "paper": 5192,
+        "delta": 17
+      }
+    },
+    "match": "Near-reproduction. Training differs by +56 rows, test by +17 rows, and class counts by a few dozen. The public release is the same case study, but not an exact row-level copy of Section 5.2."
+  },
+  "per_incident": [
+    {
+      "incident": 1,
+      "rows": 3263,
+      "unique_rows": 256,
+      "normal": 1871,
+      "faulty": 1392,
+      "prevalence": 0.4266012871590561,
+      "ambient_values": [
+        17.7
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 1392,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    },
+    {
+      "incident": 2,
+      "rows": 7024,
+      "unique_rows": 595,
+      "normal": 4986,
+      "faulty": 2038,
+      "prevalence": 0.2901480637813212,
+      "ambient_values": [
+        28.4
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 2038,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    },
+    {
+      "incident": 3,
+      "rows": 1309,
+      "unique_rows": 146,
+      "normal": 895,
+      "faulty": 414,
+      "prevalence": 0.3162719633307869,
+      "ambient_values": [
+        15.0
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 414,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    },
+    {
+      "incident": 4,
+      "rows": 8670,
+      "unique_rows": 781,
+      "normal": 6162,
+      "faulty": 2508,
+      "prevalence": 0.2892733564013841,
+      "ambient_values": [
+        11.5,
+        12.5
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 2508,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    },
+    {
+      "incident": 5,
+      "rows": 3052,
+      "unique_rows": 742,
+      "normal": 2120,
+      "faulty": 932,
+      "prevalence": 0.3053735255570118,
+      "ambient_values": [
+        15.9
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 932,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    },
+    {
+      "incident": 6,
+      "rows": 2157,
+      "unique_rows": 213,
+      "normal": 1839,
+      "faulty": 318,
+      "prevalence": 0.1474269819193324,
+      "ambient_values": [
+        14.6
+      ],
+      "label_runs": 2,
+      "first_label": 1,
+      "single_transition_index": 318,
+      "forward_normal_to_faulty_transitions": 0,
+      "backward_faulty_to_normal_transitions": 1
+    }
+  ],
+  "duplicates": {
+    "exact_duplicate_rows": 22742,
+    "duplicate_feature_rows": 22742,
+    "unique_rows": 2733,
+    "duplicate_share": 0.8927183513248282,
+    "train_test_exact_feature_overlap": 0,
+    "consecutive_identical_share": {
+      "1": 0.9095646842427958,
+      "2": 0.8664388437989463,
+      "3": 0.8631498470948012,
+      "4": 0.8606529011420002,
+      "5": 0.711897738446411,
+      "6": 0.8831168831168831
+    },
+    "note": "Consecutive identical runs dominate. The archive appears to hold repeated sensor records or a shared row grid; rows are not independent observations."
+  },
+  "missingness": {
+    "missing_cells": 0,
+    "columns_with_missing": [],
+    "constant_columns": []
+  },
+  "units": {
+    "documented_in_archive": false,
+    "temperatures": "degrees Celsius (paper prose; not stated in the CSV)",
+    "hoist_references": "raw PLC reference units (rpm/Nm not stated)",
+    "ambient": "degrees Celsius from the on-site weather station"
+  },
+  "error_slots": {
+    "EngineErrorSlot1": {
+      "distinct_raw": 12,
+      "distinct_canonical": 10,
+      "mixed_radix": true,
+      "example_pairs": [
+        [
+          "0x1106",
+          4358
+        ],
+        [
+          "0x1203",
+          4611
+        ],
+        [
+          "0x1207",
+          4615
+        ],
+        [
+          "0x2403",
+          9219
+        ]
+      ]
+    },
+    "EngineErrorSlot3": {
+      "distinct_raw": 11,
+      "distinct_canonical": 9,
+      "mixed_radix": true,
+      "example_pairs": [
+        [
+          "0x1105",
+          4357
+        ],
+        [
+          "0x1107",
+          4359
+        ],
+        [
+          "0x2000",
+          8192
+        ],
+        [
+          "0x4101",
+          16641
+        ]
+      ]
+    },
+    "EngineErrorSlot5": {
+      "distinct_raw": 12,
+      "distinct_canonical": 9,
+      "mixed_radix": true,
+      "example_pairs": [
+        [
+          "0x2100",
+          8448
+        ],
+        [
+          "0x3303",
+          13059
+        ],
+        [
+          "0xc206",
+          49670
+        ],
+        [
+          "0xc302",
+          49922
+        ]
+      ]
+    }
+  },
+  "ambient": {
+    "distinct_values": [
+      11.5,
+      12.5,
+      14.6,
+      15.0,
+      15.9,
+      17.7,
+      28.4
+    ],
+    "constant_within_incident": true,
+    "note": "Ambient is constant inside each incident except incident 4 (11.5 and 12.5 C)."
+  },
+  "structure": {
+    "ordering": "Rows are grouped by incident; each incident has one contiguous faulty block followed by one contiguous normal block.",
+    "label_semantics": {
+      "timestamps_present": false,
+      "machine_or_carrier_id_present": false,
+      "incident_id_present": true,
+      "fault_onset_column_present": false,
+      "each_incident_has_single_block_transition": true,
+      "forward_transition_present": false,
+      "pre_onset_rows_observable": false,
+      "interpretation": "Current-state (post-onset) fault windows per incident. The CSV concatenates a faulty block before a normal block in every incident, so the released ordering contains no normal-to-faulty transition and no observable pre-onset horizon."
+    },
+    "early_warning_feasible": false,
+    "early_warning_reason": "No timestamp, no asset identifier and no normal-to-faulty transition. A prospective pre-onset horizon cannot be reconstructed."
+  },
+  "checks": {
+    "sha256_verified": true,
+    "row_count_within_1_percent_of_paper": true,
+    "all_21_paper_features_present": true,
+    "h3_reference_confirmed_absent": true,
+    "no_timestamp": true,
+    "no_machine_identifier": true,
+    "unique_record_count": 2733
+  },
+  "generated_utc": "2026-12-06T23:12:59.209987+00:00",
+  "software": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.4"
+  }
+}

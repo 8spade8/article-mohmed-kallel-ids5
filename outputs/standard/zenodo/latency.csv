@@ -1,0 +1,3 @@
+evidence,model,median_ms,p95_ms,serialized_kb,scope
+REAL_ZENODO,logistic,2.50235,2.996875,3.572265625,"one raw row, preprocessing plus score"
+REAL_ZENODO,xgboost,3.5627,5.195749999999997,237.5107421875,"one raw row, preprocessing plus score"

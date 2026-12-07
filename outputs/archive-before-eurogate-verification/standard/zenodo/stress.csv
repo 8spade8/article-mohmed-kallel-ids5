@@ -1,0 +1,17 @@
+evidence,scenario,feature_set,model,average_precision,f1,delta_ap_vs_nominal
+REAL_ZENODO,nominal,raw,logistic,1.0,1.0,0.0
+REAL_ZENODO,noise,raw,logistic,1.0,1.0,0.0
+REAL_ZENODO,missing,raw,logistic,0.9999835796387521,0.9872340425531915,-1.6420361247937443e-05
+REAL_ZENODO,dropout,raw,logistic,1.0,0.9560439560439561,0.0
+REAL_ZENODO,unavailable,raw,logistic,0.7745676516729735,0.7846674182638106,-0.22543234832702652
+REAL_ZENODO,drift,raw,logistic,1.0,1.0,0.0
+REAL_ZENODO,freeze,raw,logistic,1.0,1.0,0.0
+REAL_ZENODO,physical_shift,raw,logistic,1.0,1.0,0.0
+REAL_ZENODO,nominal,causal_residual,logistic,1.0,0.9883720930232558,0.0
+REAL_ZENODO,noise,causal_residual,logistic,1.0,0.9868995633187773,0.0
+REAL_ZENODO,missing,causal_residual,logistic,1.0,0.9898403483309144,0.0
+REAL_ZENODO,dropout,causal_residual,logistic,1.0,1.0,0.0
+REAL_ZENODO,unavailable,causal_residual,logistic,0.9613730850144114,0.9569093610698366,-0.03862691498558857
+REAL_ZENODO,drift,causal_residual,logistic,1.0,1.0,0.0
+REAL_ZENODO,freeze,causal_residual,logistic,1.0000000000000002,0.9854227405247813,2.220446049250313e-16
+REAL_ZENODO,physical_shift,causal_residual,logistic,1.0,0.9642857142857143,0.0

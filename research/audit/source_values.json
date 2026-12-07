@@ -1,0 +1,49 @@
+{
+  "evidence_category": "PAPER_REPORTED",
+  "doi": "10.3390/s25133923",
+  "paper_file": "Machine Learning-Based Predictive Maintenance at Smart Ports Using IoT Sensor Data (1).pdf",
+  "paper_sha256": "df43c915db2f3e585b2d99cd2d8d617c6f2038a8446c33e18b9a8452023d430c",
+  "confusion_order": ["TN", "FP", "FN", "TP"],
+  "hydraulic": {
+    "figure_3_states": [[0,0,0],[0,0,1],[0,1,0],[0,1,1],[1,0,0],[1,0,1],[1,1,0],[1,1,1]],
+    "frequent_states": [0,2,3,6],
+    "threshold": 1.5,
+    "selected_quantile": 0.9,
+    "figure_5_auc_display": 0.64,
+    "table_1_counts": [453,40,1,5],
+    "published_metrics": {"accuracy":0.918,"precision":0.833,"recall":0.111,"specificity":0.998}
+  },
+  "inverter": {
+    "carriers": 15,
+    "training_incidents": 4,
+    "test_incidents": 2,
+    "training_counts_normal_fault": [13860,6350],
+    "test_counts_normal_fault": [3947,1245],
+    "figure_8_counts": {"ANN":[3881,66,0,1245],"DT":[3947,0,290,955],"RF":[3947,0,243,1002],"XGBoost":[3947,0,243,1002],"GNB":[3944,3,268,977]},
+    "table_4_metrics": {
+      "ANN":{"accuracy":0.9873,"precision":0.975,"recall":0.990,"f1":0.980},
+      "DT":{"accuracy":0.9441,"precision":0.965,"recall":0.885,"f1":0.915},
+      "RF":{"accuracy":0.9532,"precision":0.970,"recall":0.900,"f1":0.930},
+      "XGBoost":{"accuracy":0.9532,"precision":0.970,"recall":0.900,"f1":0.930},
+      "GNB":{"accuracy":0.9478,"precision":0.970,"recall":0.890,"f1":0.925}
+    }
+  },
+  "table_2_importance": {
+    "H1InverterTemperature":0.612,"D1MotorTemperature":0.468,"D2InverterTemperature":0.448,"H2InverterTemperature":0.341,"D3InverterTemperature":0.229,"H1MotorTemperature":0.203,"Hoist2TorqueReference":0.200,"AmbientTemperature":0.198,"D1InverterTemperature":0.195,"Hoist1TorqueReference":0.194,"EngineErrorSlot3":0.193,"D4InverterTemperature":0.184,"Hoist2SpeedReference":0.179,"Hoist1SpeedReference":0.179,"D3MotorTemperature":0.179,"H2MotorTemperature":0.176,"D2MotorTemperature":0.158,"EngineErrorSlot1":0.158,"EngineErrorSlot5":0.154,"EngineTemperature":0.144,"D4MotorTemperature":0.136
+  },
+  "table_3_grid": {
+    "ANN": {
+      "batch_size":{"options":[16,32,64],"optimal":64},"epochs":{"options":[10,20,50],"optimal":20},"model_dropout_rate":{"options":[0.0,0.2,0.3,0.5],"optimal":0.0},"model_neurons":{"options":[32,64,128],"optimal":128},"model_optimizer":{"options":["adam","sgd"],"optimal":"adam"},"validation_split":{"options":[0.1,0.2],"optimal":0.1}
+    },
+    "DT": {
+      "ccp_alpha":{"options":[0.1,0.01,0.001],"optimal":0.001},"criterion":{"options":["gini","entropy"],"optimal":"gini"},"max_depth":{"options":[null,10,20,30],"optimal":null},"min_samples_leaf":{"options":[1,5,10],"optimal":1},"min_samples_split":{"options":[2,10,20],"optimal":2},"splitter":{"options":["best","random"],"optimal":"random"}
+    },
+    "RF": {
+      "criterion":{"options":["gini","entropy"],"optimal":"entropy"},"max_depth":{"options":[null,10,20,30],"optimal":null},"max_features":{"options":[10,20,30,40],"optimal":10},"min_samples_leaf":{"options":[1,5,10],"optimal":1},"min_samples_split":{"options":[2,10,20],"optimal":2},"n_estimators":{"options":[100,200,300],"optimal":100}
+    },
+    "XGBoost": {
+      "colsample_bytree":{"options":[0.6,0.8,1.0],"optimal":0.6},"learning_rate":{"options":[0.01,0.1,0.2],"optimal":0.1},"max_depth":{"options":[3,6,9],"optimal":3},"n_estimators":{"options":[100,200,300],"optimal":300},"subsample":{"options":[0.6,0.8,1.0],"optimal":0.6}
+    },
+    "GNB":{"var_smoothing":{"options":[1e-9,1e-8,1e-7,1e-6,1e-5,0.0001,0.001,0.01,0.1,1.0],"optimal":1.0}}
+  }
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 413, in <module>
+    main()
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 364, in main
+    regeneration = write_regeneration_manifest(root, folder, summary, records, zenodo_audit)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 247, in write_regeneration_manifest
+    commands = [{"stage": Path(record["log"].stem).name,
+                               ^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'stem'

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 194, in <module>
+    main()
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 152, in main
+    pages = render_and_verify(folder, render_dir, values)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 59, in render_and_verify
+    page.get_pixmap(matrix=fitz.Matrix(0.85, 0.85), alpha=False).save(render_dir / f"{name}-{i:02}.png")
+                           ^^^^
+NameError: name 'fitz' is not defined

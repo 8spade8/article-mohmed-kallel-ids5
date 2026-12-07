@@ -1,0 +1,11 @@
+id,kind,title,url,locator,access_date
+S01,publisher,Aslam et al. Sensors 25 3923,https://doi.org/10.3390/s25133923,Sections 3–5 and Data Availability,2026-12-03
+S02,preprint,Machine Learning Based Predictive Maintenance at Smart Ports Using IoT Sensor Data,https://www.preprints.org/manuscript/202505.2382,Preprint record,2026-12-03
+S03,repository,Cyprus University of Technology publication record,https://ktisis.cut.ac.cy/entities/publication/c8c0585e-818b-4deb-b740-b019386445ff,Publication record,2026-12-03
+S04,project,aerOS D5.4,https://aeros-project.eu/wp-content/uploads/2025/11/D5.4.pdf#page=164,Pilot 4,2026-12-03
+S05,dataset,Condition Monitoring of Hydraulic Systems,https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems,Dataset methods and license,2026-12-03
+S06,article,Cross-validation strategies for structured data,https://doi.org/10.1111/ecog.02881,Blocked evaluation,2026-12-03
+S07,article,Precision–recall for imbalanced datasets,https://doi.org/10.1371/journal.pone.0118432,Evaluation,2026-12-03
+S08,proceedings,Precision and Recall for Time Series,https://papers.neurips.cc/paper_files/paper/2018/hash/8f468c873a32bb0619eaeb2050ba45d1-Abstract.html,Range-based metrics,2026-12-03
+S09,preprint,Thermal Neural Networks,https://arxiv.org/abs/2103.16323,Lumped thermal models,2026-12-03
+S10,proceedings,Condition monitoring of a complex hydraulic system,https://doi.org/10.1109/I2MTC.2015.7151267,Primary rig article,2026-12-03

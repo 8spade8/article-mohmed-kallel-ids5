@@ -1,0 +1,23 @@
+version: 2
+thermal:
+  horizon_minutes: 20
+  sensitivity_horizons_minutes: [10, 30]
+  warmup_minutes: 12
+  rolling_minutes: 12
+  candidate_c: [0.1, 1.0, 10.0]
+  permutation_repeats: 20
+  calibration: sigmoid
+  alert_persistence: 3
+  cooldown_minutes: 5
+  hysteresis_ratio: 0.75
+  costs: {miss: 5, false_alert: 1, late: 0.5}
+hydraulic:
+  dt_seconds: 0.1
+  interval_minutes: 2
+  window_minutes: 8
+  minimum_window_cycles: 3
+  minimum_reference_cycles: 15
+  minimum_quality: 0.9
+  peak_prominence_bar: 6
+  peak_minimum_distance_seconds: 7
+  alert_persistence: 2

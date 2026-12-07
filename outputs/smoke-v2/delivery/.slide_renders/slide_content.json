@@ -1,0 +1,139 @@
+[
+  {
+    "title": "Predictive maintenance at smart ports",
+    "subtitle": "A study of two IoT case studies and a thermal early-warning model",
+    "body": [],
+    "notes": "Open with a pump pressure alarm and an inverter cooling alarm. Ask which could give useful warning before an outage."
+  },
+  {
+    "title": "Hydraulic alarms and inverter faults",
+    "subtitle": "Aslam et al., Sensors, 2025",
+    "body": [
+      "Hydraulic case: pressure intervals and operating states on a straddle carrier.",
+      "Inverter case: minute-resolution drive telemetry and supervised fault classification."
+    ],
+    "notes": "Point out the different sensors, sampling rates and tasks. The source paper DOI is 10.3390/s25133923."
+  },
+  {
+    "title": "Hydraulic alarms had low precision",
+    "subtitle": "Published manual labels across 499 intervals",
+    "body": [
+      "Precision 11.11% and recall 83.33%.",
+      "Five confirmed anomalies and forty false alarms."
+    ],
+    "figure": "01_paper_confusion.png",
+    "notes": "Show TP/(TP+FP) and TP/(TP+FN). A healthy-only classifier has higher accuracy because anomalies are scarce."
+  },
+  {
+    "title": "The published CDF rule is ambiguous",
+    "subtitle": "Equation and diagram checks",
+    "body": [
+      "The literal CDF difference percentile is bounded by one.",
+      "The stated 1.5 cutoff needs a scale or aggregation detail.",
+      "Figure 3 assigns states 3 and 7 to both brakes engaged."
+    ],
+    "notes": "Explain CDF versus inverse CDF. Figure 3 and the state prose also differ. Avoid adjudicating undocumented code."
+  },
+  {
+    "title": "Original data and code access",
+    "subtitle": "Publisher and public repository search",
+    "body": [
+      "The data availability statement directs requests to the corresponding author.",
+      "The project uses independently implemented methods, simulated telemetry and an independent UCI rig."
+    ],
+    "notes": "Distinguish the authors' measurements, recomputed figures and this project's experimental sources."
+  },
+  {
+    "title": "Residuals measure unexpected heating",
+    "subtitle": "A causal expected-temperature model",
+    "body": [
+      "Estimate healthy temperature using load, ambient conditions and past observations.",
+      "Subtract the estimate from the measured temperature.",
+      "Summarize recent residuals and score the prospective warning window."
+    ],
+    "notes": "Explain heat input versus cooling, then trace one timestamp's permitted inputs."
+  },
+  {
+    "title": "Validation holds out machines and time",
+    "subtitle": "T2 prospective inverter warning",
+    "body": [
+      "Fit features and models on earlier training assets.",
+      "Select thresholds using a separate development partition.",
+      "Score later test windows on unseen machines."
+    ],
+    "notes": "Random rows can share neighbors and the same incident. Distinguish ranking from the alert operating point."
+  },
+  {
+    "title": "Early-warning average precision",
+    "subtitle": "SMOKE synthetic experiment, joint holdout",
+    "body": [
+      "Raw logistic 0.141.",
+      "Residual logistic 0.110.",
+      "Shuffled-label control 0.048."
+    ],
+    "chart": [
+      0.14118252005709594,
+      0.10992361922133638
+    ],
+    "notes": "The seed-level differences range from -0.031 to -0.031. Explain the simulated fleet scope."
+  },
+  {
+    "title": "The controls limit the warning claim",
+    "subtitle": "Time-only and repeated shuffled-label diagnostics",
+    "figure": "10_label_shuffle_control.png",
+    "body": [
+      "Elapsed time alone reached AP 0.085.",
+      "Shuffled-label median AP 0.055 across 3 repeats.",
+      "Shuffled labels matched or exceeded the residual AP in 0 repeats."
+    ],
+    "notes": "Explain why episode scheduling can predict the labeled horizon. The shuffled-label distribution is descriptive."
+  },
+  {
+    "title": "Warning replay includes healthy episode tails",
+    "subtitle": "Frozen combined policy on the nominal test fleet",
+    "body": [
+      "Mean event recall: raw 0.000, residual 0.000.",
+      "False alerts per monitored hour: raw 0.000, residual 0.000.",
+      "Monitoring ends at fault onset or administrative episode closure."
+    ],
+    "notes": "The AP denominator counts fully labeled windows. Replay exposure includes the additional administrative tail."
+  },
+  {
+    "title": "Sensor stress changes the comparison",
+    "subtitle": "Nominal models evaluated on perturbed test sensors",
+    "figure": "03_robustness.png",
+    "body": [
+      "Compare both models under the same corruption.",
+      "Review the alert metrics before choosing an operating threshold."
+    ],
+    "notes": "The ranking response to missing channels, noise and operating shift is useful alongside nominal scores."
+  },
+  {
+    "title": "Public hydraulic rig benchmark",
+    "subtitle": "UCI 447, ordered held-out cycles",
+    "body": [
+      "On UCI 447, raw and phase/load-residual AP were 1.000 and 1.000. Balanced accuracy was 0.997 and 1.000 at the frozen 0.5 operating point. This experiment concerns current leakage in one rig."
+    ],
+    "notes": "Both models can reach ceiling ranking on a single controlled rig. Explain why this is a separate task."
+  },
+  {
+    "title": "From offline replay to a pilot",
+    "subtitle": "Proposed deployment",
+    "body": [
+      "Validate sensor quality, units and timestamps before scoring.",
+      "Measure event recall, false alerts per hour and lead time with operators.",
+      "Preserve existing safety controls and verify target-device timing."
+    ],
+    "notes": "Describe shadow operation and operator feedback. Host timings quantify only the measured software path."
+  },
+  {
+    "title": "Evidence for the defense",
+    "subtitle": "Audit, controlled experiment and reproducibility",
+    "body": [
+      "Use the paper matrix to explain accuracy and alert burden.",
+      "Trace the contribution from causal inputs to predictions.",
+      "Use the report and evidence ledger to describe remaining uncertainty."
+    ],
+    "notes": "End by proposing the field data needed to evaluate transfer to another port."
+  }
+]

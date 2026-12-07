@@ -1,0 +1,1 @@
+{"command": ["C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe", "scripts/run_experiments.py", "--profile", "smoke", "--output", "C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\smoke"], "exit_code": 0, "seconds": 12.708, "log": "C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\smoke\\commands\\experiments.log"}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 365, in <module>
+    main()
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 251, in main
+    zenodo_count, zenodo_audit = verify_zenodo(root, zenodo_summary)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 62, in verify_zenodo
+    real = summary["zenodo"]
+           ~~~~~~~^^^^^^^^^^
+KeyError: 'zenodo'

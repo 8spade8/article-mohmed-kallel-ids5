@@ -1,0 +1,16 @@
+{
+  "test_average_precision": {
+    "raw": 1.0,
+    "phase_residual": 1.0,
+    "phase_load_residual": 1.0
+  },
+  "paired_ap_difference_phase_load_minus_raw": {
+    "observed": 0.0,
+    "ci95": [
+      -1.1102230246251565e-16,
+      2.220446049250313e-16
+    ],
+    "replicates_retained": 1000
+  },
+  "elapsed_seconds": 32.24571189999915
+}

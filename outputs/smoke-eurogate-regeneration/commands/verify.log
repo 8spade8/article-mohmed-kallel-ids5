@@ -1,0 +1,885 @@
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:124: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  results = pd.read_csv(output / "metrics.csv", float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:129: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(handle, dtype={"row_id": str}, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:159: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  events = pd.read_csv(output / "events.csv", float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:160: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  details = pd.read_csv(output / "details.csv", keep_default_na=False, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:174: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  replay = pd.read_csv(output / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:89: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table = pd.read_csv(root / "zenodo" / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:89: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table = pd.read_csv(root / "zenodo" / name, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(path, float_precision="round_trip")
+C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py:106: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  scores = pd.read_csv(root / "zenodo/predictions/stress.csv.gz", float_precision="round_trip")
+Traceback (most recent call last):
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 468, in <module>
+    main()
+  File "C:\Users\Mohamed\Desktop\Article Moez\scripts\verify_artifacts.py", line 373, in main
+    assert [title.strip() for _, title in headings] == [entry["title"] for entry in deck(content, summary["profile"])]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,22 @@
+test_gap_requires_an_explicit_invalid_sample (test_research.AlertTests.test_gap_requires_an_explicit_invalid_sample) ... ok
+test_nonfinite_score_interrupts_alert (test_research.AlertTests.test_nonfinite_score_interrupts_alert) ... ok
+test_one_alert_credit_per_incident (test_research.AlertTests.test_one_alert_credit_per_incident) ... ok
+test_persistence_and_bad_data_reset (test_research.AlertTests.test_persistence_and_bad_data_reset) ... ok
+test_replay_retains_healthy_tail_and_stops_an_event_at_onset (test_research.AlertTests.test_replay_retains_healthy_tail_and_stops_an_event_at_onset) ... ok
+test_binary_metrics (test_research.MathTests.test_binary_metrics) ... ok
+test_bounded_distance_is_not_a_probability (test_research.MathTests.test_bounded_distance_is_not_a_probability) ... ok
+test_hydraulic_score_units (test_research.MathTests.test_hydraulic_score_units) ... ok
+test_published_counts (test_research.MathTests.test_published_counts) ... ok
+test_undefined_precision_is_missing (test_research.MathTests.test_undefined_precision_is_missing) ... ok
+test_deterministic_generator (test_research.TemporalTests.test_deterministic_generator) ... ok
+test_distinct_held_out_groups_and_times (test_research.TemporalTests.test_distinct_held_out_groups_and_times) ... ok
+test_future_perturbation_cannot_change_previous_features (test_research.TemporalTests.test_future_perturbation_cannot_change_previous_features) ... ok
+test_hydraulic_sampling_and_finite_state (test_research.TemporalTests.test_hydraulic_sampling_and_finite_state) ... ok
+test_production_feature_names_exclude_metadata (test_research.TemporalTests.test_production_feature_names_exclude_metadata) ... ok
+test_prospective_label_boundaries (test_research.TemporalTests.test_prospective_label_boundaries) ... ok
+test_test_values_do_not_change_reference_fit (test_research.TemporalTests.test_test_values_do_not_change_reference_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.091s
+
+OK

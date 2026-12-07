@@ -1,0 +1,7 @@
+seed,model,calls,median_ms,p95_ms,scope
+42,raw,40,4.58385,5.208799999999998,"one prepared row, preprocessing plus score"
+42,residual,40,5.255800000000001,5.6890849999999995,"one prepared row, preprocessing plus score"
+71,raw,40,4.74905,5.657789999999999,"one prepared row, preprocessing plus score"
+71,residual,40,7.9831,10.182379999999997,"one prepared row, preprocessing plus score"
+199,raw,40,6.89515,7.7575,"one prepared row, preprocessing plus score"
+199,residual,40,5.6659,6.0347,"one prepared row, preprocessing plus score"

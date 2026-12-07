@@ -1,0 +1,67 @@
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (160) reached and the optimization hasn't converged yet.
+  warnings.warn(
+T1, seed 42: 1.64 s
+T2, seed 42: 5.07 s
+H1/H2, seed 42: 1.89 s
+{
+  "profile": "smoke",
+  "configuration_sha256": "42bdbeb659eaa911c48f9774c8151da166b40d53ce2840460adc2fca15774ca6",
+  "started_utc": "2026-12-03T20:29:07.631487+00:00",
+  "config": {
+    "profile": "smoke",
+    "seeds": [
+      42
+    ],
+    "paper_scale": 0.1,
+    "episodes_per_machine": 3,
+    "hydraulic_episodes": 9,
+    "hydraulic_minutes": 35,
+    "bootstrap_repeats": 20,
+    "history": false
+  },
+  "evaluation": {
+    "version": 1,
+    "thermal": {
+      "horizon_minutes": 20,
+      "sensitivity_horizons_minutes": [
+        10,
+        30
+      ],
+      "warmup_minutes": 12,
+      "rolling_minutes": 12,
+      "candidate_c": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "calibration": "sigmoid",
+      "alert_persistence": 3,
+      "cooldown_minutes": 5,
+      "hysteresis_ratio": 0.75,
+      "costs": {
+        "miss": 5,
+        "false_alert": 1,
+        "late": 0.5
+      }
+    },
+    "hydraulic": {
+      "dt_seconds": 0.1,
+      "interval_minutes": 2,
+      "window_minutes": 8,
+      "minimum_window_cycles": 3,
+      "minimum_reference_cycles": 15,
+      "minimum_quality": 0.9,
+      "peak_prominence_bar": 6,
+      "peak_minimum_distance_seconds": 7,
+      "alert_persistence": 2
+    }
+  },
+  "metrics": 41,
+  "event_results": 102,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1"
+}

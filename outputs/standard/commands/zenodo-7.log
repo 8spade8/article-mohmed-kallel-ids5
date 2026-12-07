@@ -1,0 +1,94 @@
+Rows 25,475, unique 2,733, incidents 6
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+C:\Users\Mohamed\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\neural_network\_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (20) reached and the optimization hasn't converged yet.
+  warnings.warn(
+{
+  "reproduction_rf": {
+    "accuracy": {
+      "published": 0.9532,
+      "recomputed": 0.952966,
+      "delta": -0.0002340000000000675
+    },
+    "precision": {
+      "published": 0.97,
+      "recomputed": 1.0,
+      "delta": 0.030000000000000027
+    },
+    "recall": {
+      "published": 0.9,
+      "recomputed": 0.804,
+      "delta": -0.09599999999999997
+    },
+    "f1": {
+      "published": 0.93,
+      "recomputed": 0.891353,
+      "delta": -0.0386470000000001
+    }
+  },
+  "r1_verbatim": {
+    "ann": 1.0,
+    "decision_tree": 0.807,
+    "random_forest": 0.983,
+    "xgboost": 0.981,
+    "gaussian_nb": 0.99
+  },
+  "r1_loio": {
+    "ann": 1.0,
+    "decision_tree": 0.85,
+    "random_forest": 0.862,
+    "xgboost": 0.698,
+    "gaussian_nb": 0.843
+  },
+  "r2_dedup": {
+    "ambient_only": 0.345,
+    "causal_residual": 0.998,
+    "combined_no_residual": 1.0,
+    "error_flags_only": 0.99,
+    "inverter_temperature_only": 0.946,
+    "position_ambient": 0.975,
+    "position_only": 0.976,
+    "raw": 1.0,
+    "residual_plus_raw": 1.0
+  },
+  "r2_loio_dedup": {
+    "ambient_only": 0.301,
+    "causal_residual": 0.992,
+    "combined_no_residual": 1.0,
+    "error_flags_only": 0.793,
+    "inverter_temperature_only": 0.95,
+    "position_ambient": 1.0,
+    "position_only": 1.0,
+    "raw": 0.999,
+    "residual_plus_raw": 1.0
+  },
+  "shuffle": {
+    "observed_residual_ap": 0.9983376947466791,
+    "repeats": 20,
+    "median": 0.3884407294579817,
+    "low": 0.21821403025355968,
+    "high": 0.910464318739254,
+    "at_or_above_observed": 0
+  },
+  "early_warning": false
+}

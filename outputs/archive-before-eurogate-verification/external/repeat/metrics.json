@@ -1,0 +1,233 @@
+{
+  "experiment_id": "E12",
+  "category": "PUBLIC_DATASET_BENCHMARK",
+  "status": "executed",
+  "run_started_utc": "2026-12-03T20:24:00.143967+00:00",
+  "dataset_doi": "10.24432/C5CW21",
+  "dataset_url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+  "dataset_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "configuration_sha256": "55efc4fec4e66c946ac35b562f645491550dd2bf951a1d6ff3d98cad41a5b5a5",
+  "script_sha256": "83d89d106cc95bd16d987a58776cf883304ee1e0634960f39120fbcd0ab05cdf",
+  "dataset": "UCI 447 Condition Monitoring of Hydraulic Systems",
+  "task": "Current pump leakage detection upon completion of a 60-second test-rig cycle",
+  "parameters": {
+    "train_fraction": 0.55,
+    "validation_end_fraction": 0.75,
+    "gap_cycles": 15,
+    "phase_bins": 6,
+    "ridge_alpha": 10,
+    "bootstrap_block_cycles": 30,
+    "bootstrap_replicates": 1000,
+    "seed": 42,
+    "random_forest": {
+      "n_estimators": 250,
+      "min_samples_leaf": 5,
+      "max_features": 0.7,
+      "class_weight": "balanced_subsample",
+      "random_state": 42,
+      "n_jobs": 1
+    }
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1"
+  },
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64"
+  },
+  "splits": {
+    "train": {
+      "cycle_first": 1,
+      "cycle_last": 1212,
+      "n": 1212,
+      "healthy": 716,
+      "weak": 246,
+      "severe": 250
+    },
+    "gap_1": {
+      "cycle_first": 1213,
+      "cycle_last": 1227,
+      "n": 15,
+      "healthy": 0,
+      "weak": 0,
+      "severe": 15
+    },
+    "validation": {
+      "cycle_first": 1228,
+      "cycle_last": 1653,
+      "n": 426,
+      "healthy": 281,
+      "weak": 82,
+      "severe": 63
+    },
+    "gap_2": {
+      "cycle_first": 1654,
+      "cycle_last": 1668,
+      "n": 15,
+      "healthy": 15,
+      "weak": 0,
+      "severe": 0
+    },
+    "test": {
+      "cycle_first": 1669,
+      "cycle_last": 2205,
+      "n": 537,
+      "healthy": 209,
+      "weak": 164,
+      "severe": 164
+    }
+  },
+  "models": {
+    "raw": {
+      "experiment_id": "E12-raw",
+      "feature_count": 72,
+      "fit_seconds": 2.0534546000017144,
+      "test_batch_inference_seconds": 0.020426400002179435,
+      "threshold": 0.5,
+      "validation": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 281,
+        "fp": 0,
+        "fn": 0,
+        "tp": 145
+      },
+      "test": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 0.9969512195121951,
+        "precision": 1.0,
+        "recall": 0.9939024390243902,
+        "f1": 0.9969418960244648,
+        "tn": 209,
+        "fp": 0,
+        "fn": 2,
+        "tp": 326
+      }
+    },
+    "phase_residual": {
+      "experiment_id": "E12-phase_residual",
+      "feature_count": 88,
+      "fit_seconds": 2.4745014000000083,
+      "test_batch_inference_seconds": 0.03231309999682708,
+      "threshold": 0.5,
+      "validation": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 281,
+        "fp": 0,
+        "fn": 0,
+        "tp": 145
+      },
+      "test": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 0.9969512195121951,
+        "precision": 1.0,
+        "recall": 0.9939024390243902,
+        "f1": 0.9969418960244648,
+        "tn": 209,
+        "fp": 0,
+        "fn": 2,
+        "tp": 326
+      }
+    },
+    "phase_load_residual": {
+      "experiment_id": "E12-phase_load_residual",
+      "feature_count": 88,
+      "fit_seconds": 3.4170321999990847,
+      "test_batch_inference_seconds": 0.06431879999945522,
+      "threshold": 0.5,
+      "validation": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 281,
+        "fp": 0,
+        "fn": 0,
+        "tp": 145
+      },
+      "test": {
+        "average_precision": 1.0,
+        "roc_auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tn": 209,
+        "fp": 0,
+        "fn": 0,
+        "tp": 328
+      }
+    }
+  },
+  "healthy_train_cycle_count": 716,
+  "healthy_pressure_reference_bar": [
+    [
+      187.01440865948194,
+      8.78916587467038,
+      0.3313006157930227,
+      0.007160452512605212
+    ],
+    [
+      143.73421028947027,
+      118.18262552619377,
+      2.06496089477344,
+      0.009510224852309037
+    ],
+    [
+      154.1569225554653,
+      128.7971710791775,
+      1.976162539965573,
+      0.00697162710026498
+    ],
+    [
+      162.29658942470894,
+      136.85252036207612,
+      2.0318838130989882,
+      0.002873709493292971
+    ],
+    [
+      152.86108371259388,
+      127.40551746088173,
+      2.033333359405106,
+      0.001013925977445054
+    ],
+    [
+      147.75679260126068,
+      122.25841644628102,
+      2.0461359393813496,
+      0.0007571396651835827
+    ]
+  ],
+  "prediction_file": "predictions.csv",
+  "split_file": "splits.csv",
+  "warnings": [
+    "Single apparatus and one intervention sequence.",
+    "Cycle order comes from row numbering, without individual timestamps.",
+    "Positive labels are imposed contemporaneous leakage states.",
+    "Flow proxies may mediate effects of pump degradation."
+  ],
+  "paired_ap_difference_phase_load_minus_raw": {
+    "observed": 0.0,
+    "ci95": [
+      -1.1102230246251565e-16,
+      2.220446049250313e-16
+    ],
+    "replicates_retained": 1000
+  },
+  "elapsed_seconds": 22.468920699997398
+}

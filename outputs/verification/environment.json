@@ -1,0 +1,13 @@
+{
+  "cpu": "AMD Ryzen 5 4600H with Radeon Graphics         ",
+  "logical_cores": 12,
+  "ram_gib": 15.42,
+  "visible_gpu": [
+    "AMD Radeon(TM) Graphics",
+    "NVIDIA GeForce RTX 3050 Laptop GPU"
+  ],
+  "benchmark_compute": "CPU",
+  "free_workspace_gib": 0.43,
+  "rendering": "LibreOffice + PyMuPDF; Artifact Tool slide images",
+  "internet": "UCI archive and source locations reached"
+}

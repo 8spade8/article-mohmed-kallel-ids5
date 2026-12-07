@@ -1,0 +1,7 @@
+evidence,replicate,model,average_precision,feature_set
+REAL_ZENODO,0,logistic,0.2854817209010002,raw
+REAL_ZENODO,1,logistic,0.22080355216059447,raw
+REAL_ZENODO,2,logistic,0.25150254001667804,raw
+REAL_ZENODO,0,logistic,0.38357702718088954,causal_residual
+REAL_ZENODO,1,logistic,0.21839930111544392,causal_residual
+REAL_ZENODO,2,logistic,0.2213407223923278,causal_residual

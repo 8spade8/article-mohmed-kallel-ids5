@@ -1,0 +1,17 @@
+scenario,feature_set,model,average_precision,f1,delta_ap_vs_nominal
+nominal,raw,logistic,1.0,1.0,0.0
+noise,raw,logistic,1.0,1.0,0.0
+missing,raw,logistic,0.9999835796387521,0.9872340425531915,-1.6420361247937443e-05
+dropout,raw,logistic,1.0,0.9560439560439561,0.0
+unavailable,raw,logistic,0.7745676516729735,0.7846674182638106,-0.22543234832702652
+drift,raw,logistic,1.0,1.0,0.0
+freeze,raw,logistic,1.0,1.0,0.0
+physical_shift,raw,logistic,1.0,1.0,0.0
+nominal,causal_residual,logistic,1.0,0.9883720930232558,0.0
+noise,causal_residual,logistic,1.0,0.9868995633187773,0.0
+missing,causal_residual,logistic,1.0,0.9898403483309144,0.0
+dropout,causal_residual,logistic,1.0,1.0,0.0
+unavailable,causal_residual,logistic,0.9613730850144114,0.9569093610698366,-0.03862691498558857
+drift,causal_residual,logistic,1.0,1.0,0.0
+freeze,causal_residual,logistic,1.0000000000000002,0.9854227405247813,2.220446049250313e-16
+physical_shift,causal_residual,logistic,1.0,0.9642857142857143,0.0

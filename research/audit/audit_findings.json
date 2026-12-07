@@ -1,0 +1,13 @@
+{
+  "evidence_category": "PAPER_RECOMPUTED",
+  "source_doi": "10.3390/s25133923",
+  "findings": [
+    {"id": "A02", "locator": "Table 1", "classification": "Verified arithmetic", "finding": "TP/(TP+FP) = 5/45 and TP/(TP+FN) = 5/6."},
+    {"id": "A03", "locator": "Section 4.2", "classification": "Confirmed incompatibility under literal interpretation", "finding": "A literal percentile of the unitless CDF difference cannot exceed one.", "unknown": "The authors' score scale and implementation."},
+    {"id": "A04", "locator": "Figure 3 and Section 4.2", "classification": "Confirmed terminology inconsistency", "finding": "The figure puts simultaneous brake engagement at states 3 and 7."},
+    {"id": "A05", "locator": "Figure 5 and Table 1", "classification": "Likely reporting ambiguity", "finding": "The plotted selected point appears near FPR 0.46 while the table implies 0.0811.", "unknown": "Whether they share a cohort or aggregation."},
+    {"id": "A06", "locator": "Figure 8 and Table 4", "classification": "Verified arithmetic and numerical discrepancy", "finding": "All accuracy values agree. Macro averaging is closest for P/R/F1, but 14 of 15 entries differ beyond usual three-digit rounding.", "unknown": "The aggregation workflow."},
+    {"id": "A07", "locator": "Sections 5.1–5.3", "classification": "Missing methodological information", "finding": "Four positive development incidents cannot supply five disjoint positive validation folds.", "unknown": "Inner fold membership and group handling."},
+    {"id": "A09", "locator": "Section 3.2", "classification": "Confirmed specification discrepancy", "finding": "The manufacturer documentation for the named Omron unit differs from the published memory and interface description.", "unknown": "The installed module and gateway interfaces."}
+  ]
+}

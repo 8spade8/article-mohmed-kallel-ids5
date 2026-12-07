@@ -1,0 +1,11 @@
+# UCI 447 hydraulic condition-monitoring data card
+
+- **Owner and citation** — ZeMA test-rig researchers Nikolai Helwig, Eliseo Pignanelli and Andreas Schütze. *Condition monitoring of hydraulic systems*. UCI Machine Learning Repository, DOI 10.24432/C5CW21. [Repository record](https://doi.org/10.24432/C5CW21)
+- **License and access** — public download under CC BY 4.0. The archived source remains unmodified. [Official archive](https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip)
+- **Acquisition** — 2,205 numbered 60-second cycles from a single laboratory hydraulic rig under a repeating controlled load schedule. Four component conditions are varied. [Primary experimental study](https://ieeexplore.ieee.org/document/7151267)
+- **Measured inputs used** — PS1–PS4 pressure in bar at 100 Hz, FS1–FS2 flow in L/min at 10 Hz. E12 reduces each signal to six 10-second means and standard deviations. The remaining source sensor files are excluded. The benchmark checks matrix dimensions and finite values.
+- **Target** — third column of UCI's profile table. Healthy/weak/severe internal pump leakage values are 0/1/2. Binary detection groups 1 and 2 together. Other component conditions and the stable flag are excluded from predictors. Healthy pump labels define the training reference only.
+- **Forward split** — one-based cycle numbers 1–1212 train, 1228–1653 validation and 1669–2205 test, with 15 discarded cycles between adjacent splits. Healthy/weak/severe counts are 716/246/250, 281/82/63 and 209/164/164, respectively. There are 12 leakage-code transitions among the 537 test cycles, indicating substantial serial structure.
+- **Scope** — detection of experimentally imposed leakage at completion of a 60-second cycle. The archive provides cycle numbers without machine identifiers, maintenance logs or field event timestamps. Neighboring cycles can share an intervention state. The evidence concerns one rig under repeated loads, with no held-out assets or real port telemetry. Other components can vary alongside pump leakage. Flow is a measured proxy that can respond to leakage, so conditional residuals have an ambiguous causal interpretation.
+
+See [the frozen evaluation protocol](external_uci447_protocol.md) for features, comparisons, and uncertainty.

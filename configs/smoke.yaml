@@ -1,0 +1,8 @@
+profile: smoke
+seeds: [42]
+paper_scale: 0.1
+episodes_per_machine: 3
+hydraulic_episodes: 9
+hydraulic_minutes: 35
+bootstrap_repeats: 20
+history: false

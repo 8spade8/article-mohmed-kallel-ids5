@@ -1,0 +1,42 @@
+{
+  "evidence_category": "PAPER_RECOMPUTED",
+  "literal_cdf": {
+    "proof": "For all x, both CDF values are in [0,1], hence absolute differences and their fractiles are in [0,1].",
+    "bound": 1,
+    "threshold": 1.5,
+    "can_exceed_threshold": false,
+    "example_max_difference": 0.6666666666666666
+  },
+  "quantile_function": {
+    "reference_seconds": [
+      20,
+      22,
+      24
+    ],
+    "observed_seconds": [
+      23,
+      25,
+      27
+    ],
+    "example_q90_seconds": 3,
+    "can_exceed_threshold": true
+  },
+  "figure_3_state_ids_match_binary_mapping": true,
+  "figure_3_both_brakes_engaged": [
+    3,
+    7
+  ],
+  "prose_states_claimed_both_engaged": [
+    1,
+    5
+  ],
+  "five_incident_disjoint_validation_folds_possible": false,
+  "grid_candidates": {
+    "ANN": 432,
+    "DT": 432,
+    "RF": 864,
+    "XGBoost": 243,
+    "GNB": 10
+  },
+  "grid_five_fold_fits_excluding_refit": 9905
+}

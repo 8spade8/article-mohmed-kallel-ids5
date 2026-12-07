@@ -1,0 +1,121 @@
+{
+  "profile": "standard",
+  "seeds": [
+    42,
+    71,
+    199
+  ],
+  "commands": [
+    {
+      "stage": "experiments",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_experiments.py --profile standard --output C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard"
+    },
+    {
+      "stage": "audit",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m src.audit_verifier"
+    },
+    {
+      "stage": "external",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_external_benchmark.py"
+    },
+    {
+      "stage": "artifacts",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/build_artifacts.py --input C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard --delivery C:\\Users\\Mohamed\\Desktop\\Article Moez\\delivery --profile standard --stage all"
+    },
+    {
+      "stage": "tests",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m unittest discover -s tests -v"
+    },
+    {
+      "stage": "verify",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/verify_artifacts.py --input C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard --delivery C:\\Users\\Mohamed\\Desktop\\Article Moez\\delivery"
+    },
+    {
+      "stage": "zenodo",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_zenodo_benchmark.py --profile standard --output C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard"
+    }
+  ],
+  "inputs": {
+    "source_pdf": {
+      "path": "Machine Learning-Based Predictive Maintenance at Smart Ports Using IoT Sensor Data (1).pdf",
+      "sha256": "df43c915db2f3e585b2d99cd2d8d617c6f2038a8446c33e18b9a8452023d430c"
+    },
+    "zenodo_csv": {
+      "path": "data/raw/zenodo_17491864/inverter_overtemperature_dataset.csv",
+      "sha256": "a4308fa4b10718218524e84b1037206f38fe89d8862fbdc90be6d4d86dbf764e",
+      "bytes": 1971058
+    }
+  },
+  "evidence_files": {
+    "summary.json": {
+      "sha256": "51323581474d4bd1e99bc003576e11156aaaf34478710116daa679a446336154",
+      "bytes": 20478
+    },
+    "metrics.csv": {
+      "sha256": "c1fb3a4c652dc31d0574881ffa2f2de976b42c904a7bba213321f776b0124fa8",
+      "bytes": 146836
+    },
+    "zenodo/summary.json": {
+      "sha256": "6b2a5c0433146804725d0718428d3940a0daad9c7cafb01b523782efe1ed915c",
+      "bytes": 44477
+    },
+    "zenodo/r1_models.csv": {
+      "sha256": "e4688b0c0ad9eee4f2d654c40dcfd6646d914d9b785b32cf879cbd3ea7c1d22b",
+      "bytes": 23961
+    },
+    "zenodo/r2_ablation.csv": {
+      "sha256": "666ec7d5224dd7e1cc98063b0401abde00c1dbd325cc64ab2b8f8e324ae7357e",
+      "bytes": 33690
+    },
+    "zenodo/bootstrap.csv": {
+      "sha256": "fb826c226d999906bd4530acba650b5ec4972567bcb84efc6ab3c8ffd3c89bdf",
+      "bytes": 290931
+    },
+    "zenodo/shuffle.csv": {
+      "sha256": "9f5243dae0eab9fb4463e9fe358c2050fe3592c5d5f14645fa96bdbe05987da3",
+      "bytes": 1795
+    },
+    "zenodo/stress.csv": {
+      "sha256": "b57ed77e4bf6b2fc7e18440b07110f485a01a6c8987a21682fe008c332c0a11b",
+      "bytes": 1189
+    },
+    "zenodo/latency.csv": {
+      "sha256": "8924152642332ad6015d666ccd279affe5ea9143050117fdfe0db698985049d2",
+      "bytes": 245
+    },
+    "zenodo/importance.csv": {
+      "sha256": "a2f24e7ab240c399c80f0f359f71394f7577468c6727400848f6a859eb0d1a85",
+      "bytes": 2662
+    },
+    "zenodo/replay.csv": {
+      "sha256": "5c69a56f69bfa34c2e5e2d5997a419f56bb8a86001597994a9719120c01234fb",
+      "bytes": 67396
+    },
+    "audit/zenodo_audit.json": {
+      "sha256": "6e3c056b8bc44101643a8a6f510c0d976044235b1586417bbcfb20d308af9f81",
+      "bytes": 10437
+    }
+  },
+  "real_data": {
+    "rows": 25475,
+    "distinct_rows": 2733,
+    "duplicate_share": 0.892718,
+    "early_warning_feasible": false
+  },
+  "deliverables": {
+    "count": 98,
+    "manifest": "delivery/delivery_manifest.json"
+  },
+  "reproduce": [
+    "python scripts/run_all.py --stage audit",
+    "python scripts/run_all.py --stage external-benchmark",
+    "python scripts/run_all.py --stage zenodo --profile standard",
+    "python scripts/run_all.py --stage all --profile standard",
+    "python scripts/run_all.py --stage verify --profile standard"
+  ],
+  "historical_archives_excluded_from_stale_scan": [
+    "outputs/smoke-v2",
+    "outputs/smoke-final",
+    "outputs/standard-v1"
+  ]
+}

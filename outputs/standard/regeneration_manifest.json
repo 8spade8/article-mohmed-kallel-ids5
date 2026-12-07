@@ -1,0 +1,155 @@
+{
+  "profile": "standard",
+  "seeds": [
+    42,
+    71,
+    199
+  ],
+  "commands": [
+    {
+      "stage": "experiments",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_experiments.py --profile standard --output C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard"
+    },
+    {
+      "stage": "audit",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m src.audit_verifier"
+    },
+    {
+      "stage": "external",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_external_benchmark.py"
+    },
+    {
+      "stage": "artifacts",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/build_artifacts.py --input C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard --delivery C:\\Users\\Mohamed\\Desktop\\Article Moez\\delivery --profile standard --stage all"
+    },
+    {
+      "stage": "tests",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m unittest discover -s tests -v"
+    },
+    {
+      "stage": "verify",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/verify_artifacts.py --input C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard --delivery C:\\Users\\Mohamed\\Desktop\\Article Moez\\delivery"
+    },
+    {
+      "stage": "zenodo",
+      "command": "C:\\Users\\Mohamed\\AppData\\Local\\Programs\\Python\\Python312\\python.exe scripts/run_zenodo_benchmark.py --profile standard --output C:\\Users\\Mohamed\\Desktop\\Article Moez\\outputs\\standard"
+    }
+  ],
+  "inputs": {
+    "source_pdf": {
+      "path": "Machine Learning-Based Predictive Maintenance at Smart Ports Using IoT Sensor Data (1).pdf",
+      "sha256": "df43c915db2f3e585b2d99cd2d8d617c6f2038a8446c33e18b9a8452023d430c"
+    },
+    "zenodo_csv": {
+      "path": "data/raw/zenodo_17491864/inverter_overtemperature_dataset.csv",
+      "sha256": "a4308fa4b10718218524e84b1037206f38fe89d8862fbdc90be6d4d86dbf764e",
+      "bytes": 1971058
+    },
+    "zenodo_record_metadata": {
+      "path": "data/raw/zenodo_17491864/record_17491864.json",
+      "sha256": "0803b59ea2943f53bd9b2bbc2dec62574370edd9c5abf55dc89499cafded8067",
+      "bytes": 5502
+    },
+    "uci_archive": {
+      "path": "data/external/uci_447.zip",
+      "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+      "bytes": 76601704
+    }
+  },
+  "evidence_files": {
+    "summary.json": {
+      "sha256": "51323581474d4bd1e99bc003576e11156aaaf34478710116daa679a446336154",
+      "bytes": 20478
+    },
+    "metrics.csv": {
+      "sha256": "c1fb3a4c652dc31d0574881ffa2f2de976b42c904a7bba213321f776b0124fa8",
+      "bytes": 146836
+    },
+    "zenodo/summary.json": {
+      "sha256": "103939537b0ff69024a442ca064e8638cf5e41f0ea079fe78b3cef0daa454da3",
+      "bytes": 71010
+    },
+    "zenodo/r1_models.csv": {
+      "sha256": "25199842142ac1716ea2a73034ec2a2e90d590fa6a9344e19085dfda465f45b6",
+      "bytes": 23961
+    },
+    "zenodo/r2_ablation.csv": {
+      "sha256": "068dc13bed88c2c62ab4c1c5fe92a0726dc5cb1091d10e0f2e2510848892fc50",
+      "bytes": 61694
+    },
+    "zenodo/bootstrap.csv": {
+      "sha256": "39451b07b6ec6c748cf98fb7abdc2d87b877bf1fe16678ca0c31cb10bd9277af",
+      "bytes": 297796
+    },
+    "zenodo/shuffle.csv": {
+      "sha256": "4c478b6a8b8f74047fe8f91adb1c23719e420b43a2c26922128b2d0116b1a0cd",
+      "bytes": 2209
+    },
+    "zenodo/stress.csv": {
+      "sha256": "69834b7eba5df22c71fa88bf1d8bfc67c379a532af2a254801037ee013e60615",
+      "bytes": 1521
+    },
+    "zenodo/latency.csv": {
+      "sha256": "05919d33eda5762a9e509209ad849f0af05eda0f364d46b6bf636658d337ef31",
+      "bytes": 245
+    },
+    "zenodo/importance.csv": {
+      "sha256": "ae3f6e486a93c9a307685c1b290fed16789487fdf2aa8a0e70a3ed2897214edc",
+      "bytes": 4991
+    },
+    "zenodo/replay.csv": {
+      "sha256": "efa8ac5686967899e75a656ff6d4b13b76d68c2e1677290901fe658174ee0412",
+      "bytes": 67046
+    },
+    "audit/zenodo_audit.json": {
+      "sha256": "fc34001749528ea5c3d0945118ec79361e3bc3d79873a95107d4ead4100255bb",
+      "bytes": 17996
+    }
+  },
+  "real_data": {
+    "rows": 25475,
+    "distinct_rows": 2733,
+    "duplicate_share": 0.892718,
+    "early_warning_feasible": false
+  },
+  "headlines": {
+    "PAPER_PUBLISHED_rf_accuracy": 0.9532,
+    "REAL_ZENODO_paper_split_rf_accuracy": 0.952966,
+    "REAL_ZENODO_naive_cv_rf_accuracy": 1.0,
+    "REAL_ZENODO_incident_holdout_rf_accuracy": 0.807239,
+    "REAL_ZENODO_residual_minus_raw_pooled_ap": {
+      "observed": -0.032149969998807926,
+      "replicates": 500,
+      "ci95": [
+        -0.06554426607519849,
+        0.03426037958163077
+      ],
+      "median": -0.026934517129726
+    },
+    "PAPER_RECOMPUTED_hydraulic_precision": 0.1111111111111111,
+    "SYNTHETIC_STANDARD_joint_raw_and_residual_ap": {
+      "raw": 0.0872503887618202,
+      "residual": 0.09140941270108721
+    },
+    "PUBLIC_UCI_447_ap": {
+      "raw": 1.0,
+      "phase_load_residual": 1.0
+    }
+  },
+  "stale_claim_scan": {
+    "scanned_files": 60,
+    "issues": 0
+  },
+  "deliverables": {
+    "count": 107,
+    "manifest": "delivery/delivery_manifest.json"
+  },
+  "reproduce": [
+    "python scripts/run_all.py --stage audit",
+    "python scripts/run_all.py --stage external-benchmark",
+    "python scripts/run_all.py --stage zenodo --profile standard",
+    "python scripts/run_all.py --stage all --profile standard",
+    "python scripts/run_all.py --stage verify --profile standard"
+  ],
+  "stale_claim_scan_scope": "Current delivery, research guides and source scripts. Prior output snapshots are excluded."
+}

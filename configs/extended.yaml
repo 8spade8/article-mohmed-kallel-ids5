@@ -1,0 +1,8 @@
+profile: extended
+seeds: [42, 71, 199, 303, 908]
+paper_scale: 1.0
+episodes_per_machine: 12
+hydraulic_episodes: 21
+hydraulic_minutes: 75
+bootstrap_repeats: 500
+history: true

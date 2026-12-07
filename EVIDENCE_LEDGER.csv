@@ -1,0 +1,25 @@
+id,track,category,finding,source_or_artifact,classification
+A01,PAPER_PUBLISHED,PAPER_REPORTED,Hydraulic scores used 499 labeled intervals,Aslam Table 1,Published matrix
+A02,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Hydraulic precision 11.11% and recall 83.33%,research/audit/computed_metrics.json,Verified arithmetic
+A03,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Literal CDF gap percentile cannot exceed one,research/audit/equation_checks.json,Confirmed incompatibility with threshold 1.5 under literal interpretation
+A04,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Figure 3 maps both brakes engaged to states 3 and 7,docs/03_forensic_paper_audit.md,Confirmed terminology inconsistency
+A05,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Figure 5 marker x visually near 0.46 versus 0.081 in Table 1,docs/03_forensic_paper_audit.md,Unresolved cohort or aggregation discrepancy
+A06,PAPER_RECOMPUTED,PAPER_RECOMPUTED,All five displayed accuracies agree with Figure 8 rounding,research/audit/metric_reconciliation.csv,Verified arithmetic
+A07,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Four positive groups cannot populate five disjoint positive folds,docs/03_forensic_paper_audit.md,Confirmed conditional limitation with splitter unknown
+A08,PAPER_RECOMPUTED,PAPER_RECOMPUTED,Fourteen macro metrics differ beyond three-place rounding,research/audit/metric_reconciliation.csv,Confirmed discrepancy with averaging workflow unknown
+S01,SYNTHETIC_STANDARD,SYNTHETIC_BASELINE,Raw logistic prospective AP on joint holdouts,outputs/standard/metrics.csv,Executed
+S02,SYNTHETIC_STANDARD,SYNTHETIC_CONTRIBUTION,Residual logistic and no-residual ablation,outputs/standard/metrics.csv,Executed
+S03,SYNTHETIC_STANDARD,SYNTHETIC_CONTRIBUTION,Paired interval conditional on simulator design,outputs/standard/uncertainty.csv,Executed
+S04,SYNTHETIC_STANDARD,SYNTHETIC_CONTRIBUTION,Alert episodes and warning lead time,outputs/standard/events.csv,Executed
+S05,SYNTHETIC_STANDARD,SYNTHETIC_BASELINE,Train-label permutation exceeded nominal residual AP,outputs/standard/metrics.csv,Executed negative control
+E01,PUBLIC_UCI_447,PUBLIC_DATASET_BENCHMARK,UCI 447 raw and residual AP both 1.000,outputs/external/metrics.json,Executed single-rig detection
+R01,REAL_ZENODO,REAL_ZENODO,Zenodo record holds one 25,475-row inverter CSV,data/raw/zenodo_17491864,SHA-256 and MD5 verified
+R02,REAL_ZENODO,REAL_ZENODO,Only 2,733 records are distinct and 89.3% of rows are exact duplicates,outputs/standard/audit/zenodo_audit.json,Confirmed duplicate and row-independence limit
+R03,REAL_ZENODO,REAL_ZENODO,Each incident is one faulty block then one normal block,outputs/standard/audit/zenodo_audit.json,No normal-to-faulty transition; early warning not evaluable
+R04,REAL_ZENODO,REAL_ZENODO,Random-forest accuracy 0.9530 versus 0.9532 published but recall 0.804 versus 0.900,outputs/standard/zenodo/summary.json,Near-reproduction not exact copy
+R05,REAL_ZENODO,REAL_ZENODO,Raw AP 1.000 and causal-residual AP 0.998 on the deduplicated paper split,outputs/standard/zenodo/r2_ablation.csv,Executed current-state detection
+R06,REAL_ZENODO,REAL_ZENODO,Position-only control reaches AP 0.976 paper split and 1.000 leave-one-incident-out,outputs/standard/zenodo/r2_ablation.csv,Executed label-order leak
+R07,REAL_ZENODO,REAL_ZENODO,Residual-minus-raw pooled held-out AP is -0.0321 with six-incident bootstrap interval [-0.0655 +0.0343],outputs/standard/zenodo/bootstrap.csv,No robust residual advantage
+R08,REAL_ZENODO,REAL_ZENODO,All 21 published features present and H3 inverter temperature absent,outputs/standard/audit/zenodo_audit.json,Confirms the Figure 6 audit discrepancy
+D01,SYNTHETIC_STANDARD,PROPOSED_DEPLOYMENT,Edge candidate with quality gate and operator review,delivery/schemas/schema_03.svg,Conceptual
+I01,SYNTHETIC_STANDARD,ILLUSTRATIVE_SIMULATION,Teaching animations,delivery/animations,Illustrative

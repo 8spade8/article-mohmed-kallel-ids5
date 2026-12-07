@@ -1,0 +1,32 @@
+test_gap_requires_an_explicit_invalid_sample (test_research.AlertTests.test_gap_requires_an_explicit_invalid_sample) ... ok
+test_nonfinite_score_interrupts_alert (test_research.AlertTests.test_nonfinite_score_interrupts_alert) ... ok
+test_one_alert_credit_per_incident (test_research.AlertTests.test_one_alert_credit_per_incident) ... ok
+test_persistence_and_bad_data_reset (test_research.AlertTests.test_persistence_and_bad_data_reset) ... ok
+test_replay_retains_healthy_tail_and_stops_an_event_at_onset (test_research.AlertTests.test_replay_retains_healthy_tail_and_stops_an_event_at_onset) ... ok
+test_binary_metrics (test_research.MathTests.test_binary_metrics) ... ok
+test_bounded_distance_is_not_a_probability (test_research.MathTests.test_bounded_distance_is_not_a_probability) ... ok
+test_hydraulic_score_units (test_research.MathTests.test_hydraulic_score_units) ... ok
+test_published_counts (test_research.MathTests.test_published_counts) ... ok
+test_undefined_precision_is_missing (test_research.MathTests.test_undefined_precision_is_missing) ... ok
+test_deterministic_generator (test_research.TemporalTests.test_deterministic_generator) ... ok
+test_distinct_held_out_groups_and_times (test_research.TemporalTests.test_distinct_held_out_groups_and_times) ... ok
+test_future_perturbation_cannot_change_previous_features (test_research.TemporalTests.test_future_perturbation_cannot_change_previous_features) ... ok
+test_hydraulic_sampling_and_finite_state (test_research.TemporalTests.test_hydraulic_sampling_and_finite_state) ... ok
+test_production_feature_names_exclude_metadata (test_research.TemporalTests.test_production_feature_names_exclude_metadata) ... ok
+test_prospective_label_boundaries (test_research.TemporalTests.test_prospective_label_boundaries) ... ok
+test_test_values_do_not_change_reference_fit (test_research.TemporalTests.test_test_values_do_not_change_reference_fit) ... ok
+test_counts_and_duplicates (test_research.ZenodoTests.test_counts_and_duplicates) ... ok
+test_expected_temperature_ignores_test_rows (test_research.ZenodoTests.test_expected_temperature_ignores_test_rows) ... ok
+test_feature_sets_exclude_identifiers_and_label (test_research.ZenodoTests.test_feature_sets_exclude_identifiers_and_label) ... ok
+test_labels_are_one_faulty_then_one_normal_block (test_research.ZenodoTests.test_labels_are_one_faulty_then_one_normal_block) ... ok
+test_loio_residual_features_are_refit_per_fold (test_research.ZenodoTests.test_loio_residual_features_are_refit_per_fold) ... ok
+test_mixed_radix_error_codes_canonicalise (test_research.ZenodoTests.test_mixed_radix_error_codes_canonicalise) ... ok
+test_outputs_carry_the_real_data_tag (test_research.ZenodoTests.test_outputs_carry_the_real_data_tag) ... ok
+test_pinned_digest_and_size (test_research.ZenodoTests.test_pinned_digest_and_size) ... ok
+test_position_control_is_a_label_leak (test_research.ZenodoTests.test_position_control_is_a_label_leak) ... ok
+test_schema_matches_the_paper (test_research.ZenodoTests.test_schema_matches_the_paper) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 4.846s
+
+OK

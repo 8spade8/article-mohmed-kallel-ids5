@@ -1,0 +1,8 @@
+profile: standard
+seeds: [42, 71, 199]
+paper_scale: 1.0
+episodes_per_machine: 8
+hydraulic_episodes: 15
+hydraulic_minutes: 60
+bootstrap_repeats: 300
+history: true
